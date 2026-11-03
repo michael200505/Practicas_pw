@@ -1,0 +1,219 @@
+/* Estilos generales - Tema Negro y Dorado */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    background-color: #121212;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado y Navegación Flexbox */
+header {
+    background-color: #0b0b0b;
+    color: #d4af37;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo-contenedor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.img-logo {
+    width: 45px !important;
+    height: 45px !important;
+    min-width: 45px !important;
+    min-height: 45px !important;
+    max-width: 45px !important;
+    max-height: 45px !important;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #d4af37;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #d4af37;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    display: block;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #d4af37;
+    color: #000000;
+    font-weight: bold;
+}
+
+nav a:active {
+    background-color: #aa8c2c;
+    color: #000000;
+}
+
+/* Layout de 2 columnas con Flexbox */
+.contenedor-principal {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+main {
+    flex: 3;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    border: 1px solid #333333;
+}
+
+aside {
+    flex: 1;
+    background: #181818;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    border: 1px solid #333333;
+}
+
+/* Tarjetas responsivas (Flexbox con flex-wrap) */
+.tarjetas-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjeta {
+    flex: 1 1 calc(50% - 15px);
+    background: #252525;
+    border: 1px solid #3a3a3a;
+    padding: 15px;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.tarjeta img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #1e1e1e;
+}
+
+th, td {
+    border: 1px solid #444444;
+    padding: 10px;
+    text-align: left;
+    color: #e0e0e0;
+}
+
+th {
+    background-color: #d4af37;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Formularios */
+fieldset {
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    padding: 20px;
+    background: #1e1e1e;
+}
+
+legend {
+    font-weight: bold;
+    color: #d4af37;
+    padding: 0 5px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #d4af37;
+}
+
+.campo input[type="text"],
+.campo input[type="email"],
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444444;
+    background-color: #121212;
+    color: #ffffff;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #d4af37;
+    outline: none;
+}
+
+button {
+    background-color: #d4af37;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #f3c653;
+}
+
+/* Pie de página */
+footer {
+    background-color: #0b0b0b;
+    color: #a0a0a0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-top: 1px solid #d4af37;
+}
+
+footer a {
+    color: #d4af37;
+}
